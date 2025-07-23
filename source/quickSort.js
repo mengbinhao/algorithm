@@ -22,5 +22,3 @@ function quickSort(arr, low, high) {
 	}
 	return arr
 }
-const arr = [5, 3, 2, 4, 1]
-quickSort(arr, 0, arr.length - 1)

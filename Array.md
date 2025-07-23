@@ -1096,3 +1096,49 @@ var hanota = function (A, B, C) {
 }
 ```
 
+## 双指针
+
+### 26.==删除排序数组重复项 E==
+
+```javascript
+const removeDuplicates = (nums) => {
+	const len = nums.length
+	if (len < 2) return len
+	let j = 1   //j指向马上要赋值的元素的下标
+	let pre = nums[0]
+	for (let i = 1; i < len; i++) {
+		if (nums[i] != pre) {
+			nums[j] = nums[i]
+			pre = nums[j]
+			j++
+		}
+	}
+	return j
+}
+
+//slow - fast pointer
+var removeDuplicates = function(nums) {
+  let slow = 1
+  for (let fast = 1, len = nums.length; fast < len; fast++) {
+    if (nums[fast] !== nums[fast - 1]) nums[slow++] = nums[fast]
+  }
+  return slow
+}
+
+const removeDuplicates2 = (nums) => {
+	const len = nums.length
+	if (len < 2) return len
+	let j = 0  //j 是上一轮找到的第 1 次出现的元素的下标
+	for (let i = 1; i < len; i++) {
+		if (nums[i] != nums[j]) {
+			j++
+			nums[j] = nums[i]
+		}
+	}
+	return j + 1
+}
+
+```
+
+
+
