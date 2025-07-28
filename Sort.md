@@ -1,3 +1,7 @@
+![](./images/sort.png)
+
+![](./images/sort2.png)
+
 ## 比较排序
 
 ### 1 bubble
