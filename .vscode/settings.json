@@ -1,3 +1,5 @@
 {
-	"cSpell.words": ["trunc"]
+	"cSpell.words": ["trunc"],
+	"jest.runMode": "on-demand",
+  "prettier.ignorePath": ".prettierignore"
 }

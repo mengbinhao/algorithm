@@ -62,7 +62,7 @@ var maxArea = function (height) {
 
 //two pointer夹逼 O(n) - O(1)
 //若移动数字较大的那个指针，那么前者「两个指针指向的数字中较小值」不会增加，后者「指针之间的距离」会减小，那么这个乘积会减小。因此移动数字较大的那个指针是不合理的
-//若保持左指针的位置不变，那么无论右指针在哪里，这个容器的容量都不会超过 
+//若保持左指针的位置不变，那么无论右指针在哪里，这个容器的容量都不会超过
 //min(x,y) ∗ t = x ∗ t
 //min(x,y) ≤ min(x,y)
 var maxArea = function (height) {
@@ -80,7 +80,7 @@ var maxArea = function (height) {
 ### [15.==三数之和 M==](https://leetcode-cn.com/problems/3sum/)
 
 ```javascript
-//brute force O(n^3) O(1) TLE
+//brute force O(n^3) O(1)
 var threeSum = function (nums) {
 	const ret = []
 	if (nums == null || nums.length < 3) return ret
