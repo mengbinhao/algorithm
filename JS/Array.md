@@ -92,7 +92,7 @@ var threeSum = function (nums) {
 				if (nums[i] + nums[j] + nums[k] === 0) {
 					//去重
 					const key = [nums[i], nums[j], nums[k]].sort()
-					//incase falsy
+					//in case falsy
 					if (map[key] === undefined) {
 						map[key] = true
 						ret.push([nums[i], nums[j], nums[k]])
@@ -502,6 +502,22 @@ var plusOne = function (digits) {
 		return 0
 	})
 	return digits
+}
+
+var plusOne = function(digits) {
+  const len = digits.length
+  for (let i = len - 1; i >= 0; i--) {
+    if (digits[i] !== 9) {
+      digits[i]++
+      for (let j = i + 1; j < len; j++) {
+        digits[j] = 0
+      }
+      return digits
+    }
+  }
+  digits = new Array(len + 1).fill(0)
+  digits[0] = 1
+  return digits
 }
 ```
 

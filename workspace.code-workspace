@@ -1,13 +1,17 @@
 {
 	"folders": [
 		{
-			"path": "."
+			"path": ".",
 		},
 		{
-			"name": ".leetcode",
-			"path": "..\\..\\jack\\.leetcode"
-		}
+			"name": "leetcode",
+			"path": "../leetcode",
+		},
 	],
-	"settings": {}
-  
+	"settings": {
+		"ruff.enable": false,
+		"python.analysis.diagnosticSeverityOverrides": {
+			"reportUndefinedVariable": "none",
+		},
+	},
 }

@@ -1,5 +1,7 @@
 {
-	"cSpell.words": ["trunc"],
-	"jest.runMode": "on-demand",
-  "prettier.ignorePath": ".prettierignore"
+	"cSpell.words": ["hanota", "subarray", "trunc", "lcpr", "leetcode"],
+	"python.analysis.typeCheckingMode": "off",
+	"python.analysis.diagnosticMode": "openFilesOnly",
+	"ruff.enable": false,
+	"python.languageServer": "None"
 }
